@@ -42,9 +42,9 @@
   "key": "6053039b33a0e8bc",
   "first_seen": "2026-11-04",
   "status": "持续跟踪",
-  "times_seen": 43,
+  "times_seen": 44,
   "closed": true,
-  "title_zh": "MARPOL 和 BWM 公约下的电子记录簿"
+  "title_zh": "MARPOL与BWM公约下的电子记录簿"
  },
  "48a9a86531f3634a": {
   "org": "LR",
@@ -70,7 +70,7 @@
   "status": "持续跟踪",
   "times_seen": 31,
   "closed": true,
-  "title_zh": "Class News 07/2026：SOLAS 滚装客船消防安全要求修正案"
+  "title_zh": "船级新闻07/2026：SOLAS修正案——滚装客船消防安全要求"
  },
  "0e288dcfc9994dac": {
   "org": "ABS",
@@ -91,9 +91,9 @@
   "key": "0e288dcfc9994dac",
   "first_seen": "2026-11-04",
   "status": "持续跟踪",
-  "times_seen": 43,
+  "times_seen": 44,
   "closed": true,
-  "title_zh": "SOLAS 对起重设备和锚机的要求"
+  "title_zh": "SOLAS对起重设备和锚机操作绞车的要求"
  },
  "e319602a0ffc3e57": {
   "org": "CCS",
@@ -136,9 +136,9 @@
   "key": "84e40f9100359bc7",
   "first_seen": "2026-11-04",
   "status": "持续跟踪",
-  "times_seen": 36,
+  "times_seen": 37,
   "closed": true,
-  "title_zh": "DNV成为日本首个获浮式海上风电规则授权的非日本机构"
+  "title_zh": "DNV成为日本首个获授权的外国浮式海上风电规则机构"
  },
  "052f897fa1225105": {
   "org": "DNV",
@@ -483,7 +483,7 @@
   "first_seen": "2026-11-04",
   "status": "本期新增",
   "times_seen": 1,
-  "title_zh": "IMO 通过新加坡主导的关于保护重要航道的决议"
+  "title_zh": "IMO通过新加坡主导的关于保护重要航道的决议"
  },
  "dc5047b4880b358a": {
   "org": "IMO",
@@ -554,24 +554,24 @@
  "d2d4ad52fb62e9d0": {
   "org": "行业",
   "org_cn": "行业媒体",
-  "title": "BIMSTEC Agreement on Maritime Transport Cooperation enters into force",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd2M5YVA4SWJMaVB2RDZKQnVQQkJ4d1l1Q0hqOV84TFJCNXMzMTRZWmRKdEhma0tzSjI3d011bGt5UUdELXViUHo0bDJISGNGVXAzeGxrZjVGUk5abmJ2NWFqUjlxWTByV2ZaTnBsT3BYUF9DR3ptMTBXMGFhcklybzluVHR5cGlVT0ZQeGJ5ODktU1R3M2JocjkxajZRUnpKdDBMRFpqNGliQVZLYTM1Rw?oc=5",
-  "summary": "BIMSTEC Agreement on Maritime Transport Cooperation enters into force   Daily Sun",
-  "pub": "2026-05-16",
+  "title": "Agreement On Maritime Biodiversity Enters Into Force",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHlPdndBNldJNGw0SW9kLXdEcW96UE11dERIanpCZHhuQkxQVE14M1ZlbE5hX045REpUX1F2b2NIR25KS05oRkpUQWd3Y3V3dGRVdmFUb25WMW1VbURtcER1dm9RSEpZUWZjNzAzZC04UG0wYk1tOVctUldZTGNSMHFoSWw3RUxCT1VzU3kxSjVZQnYtWVd0RW43ajY3Z200WEljeFo3NHBudy1wQXc?oc=5",
+  "summary": "Agreement On Maritime Biodiversity Enters Into Force    Legal 500",
+  "pub": "2026-10-30",
   "eif": "",
   "eif_prec": "",
   "type": "生效提醒",
   "tags": [],
   "source": "Google News · 生效日期（英文）",
-  "origin": "Daily Sun",
+  "origin": "Legal 500",
   "official": false,
   "favicon": "",
   "score": 45,
   "key": "d2d4ad52fb62e9d0",
+  "also": [],
   "first_seen": "2026-11-04",
-  "status": "本期新增",
-  "times_seen": 3,
-  "title_zh": "BIMSTEC海上运输合作协定生效"
+  "status": "持续跟踪",
+  "times_seen": 4
  },
  "a85f2e41e59993ca": {
   "org": "行业",
@@ -733,7 +733,7 @@
   "status": "持续跟踪",
   "times_seen": 17,
   "closed": true,
-  "title_zh": "海事领导人在釜山呼吁加强全球航运规则行动"
+  "title_zh": "海事领导人在釜山呼吁就全球航运规则采取更强行动"
  },
  "79a299cd906a7e60": {
   "org": "行业",
@@ -850,7 +850,7 @@
   "key": "c3285f3b72c2dfa9",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 28,
+  "times_seen": 29,
   "closed": true
  },
  "b1d3523830d286aa": {
@@ -878,8 +878,8 @@
   "key": "b1d3523830d286aa",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《所有船型专用海水压载舱保护涂层性能标准》修正案（MSC.557(108)）"
+  "times_seen": 20,
+  "title_zh": "《所有船型专用海水压载舱及散货船双舷侧处所保护涂层性能标准》修正案（MSC.557(108)）"
  },
  "c65cfd914602fe59": {
   "org": "IMO",
@@ -906,7 +906,7 @@
   "key": "c65cfd914602fe59",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "《2011年散货船和油船检验期间加强检验程序国际规则》修正案（MSC.553(108)）"
  },
  "9fc80e76ad147bc1": {
@@ -934,8 +934,8 @@
   "key": "9fc80e76ad147bc1",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "MARPOL 附则 VI 修正案（指定加拿大北极和挪威海为氮氧化物、硫氧化物和颗粒物排放控制区）（MEPC.392(82)）"
+  "times_seen": 20,
+  "title_zh": "MARPOL 附则VI修正案（将加拿大北极和挪威海指定为氮氧化物、硫氧化物和颗粒物排放控制区）（MEPC.392(82)）"
  },
  "ee0adce83707cac3": {
   "org": "IMO",
@@ -954,12 +954,12 @@
   "favicon": "",
   "eif_src": "list",
   "fixed_org": true,
-  "score": 79,
+  "score": 87,
   "key": "ee0adce83707cac3",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《2008年NOx技术规则》修正案（船用柴油机使用多发动机运行剖面，包括澄清发动机试验循环）（MEPC.397(83)）"
+  "times_seen": 20,
+  "title_zh": "《2008年NOx技术规则》修正案（船用柴油机采用多发动机运行模式，含澄清发动机试验循环）（MEPC.397(83)）"
  },
  "c68fc7e79d340c76": {
   "org": "IMO",
@@ -985,7 +985,7 @@
   "key": "c68fc7e79d340c76",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "《国际消防安全系统规则》（FSS规则）修正案（MSC.555(108)）"
  },
  "2040627677432893": {
@@ -1012,7 +1012,7 @@
   "key": "2040627677432893",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "《原油船货油舱保护涂层性能标准》修正案（MSC.558(108)）"
  },
  "0784cfa0d9b3ec84": {
@@ -1039,7 +1039,7 @@
   "key": "0784cfa0d9b3ec84",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "《国际救生设备规则》（LSA规则）修正案（MSC.554(108)）"
  },
  "a87298379e6d413c": {
@@ -1066,8 +1066,8 @@
   "key": "a87298379e6d413c",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "MARPOL 公约议定书 I 修正案（MEPC.384(81)）"
+  "times_seen": 20,
+  "title_zh": "MARPOL公约议定书I修正案（MEPC.384(81)）"
  },
  "69adde203dd739c3": {
   "org": "IMO",
@@ -1091,8 +1091,8 @@
   "key": "69adde203dd739c3",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "SOLAS 第 II-2 章关于闪点的修正案（MSC.520(106)）"
+  "times_seen": 20,
+  "title_zh": "SOLAS第II-2章关于闪点的修正案（MSC.520(106)）"
  },
  "d36aff0cb8ec09bf": {
   "org": "IMO",
@@ -1116,8 +1116,8 @@
   "key": "d36aff0cb8ec09bf",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "1978年SOLAS议定书（MSC.522(106)）"
+  "times_seen": 20,
+  "title_zh": "1978年SOLAS议定书修正案（MSC.522(106)）"
  },
  "65ff2df25e46a758": {
   "org": "IMO",
@@ -1141,8 +1141,8 @@
   "key": "65ff2df25e46a758",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "IGC和IGF规则修正案：《国际散装运输液化气体船舶构造和设备规则》（IGC规则）第6章修正案（MSC.523(106)）"
+  "times_seen": 20,
+  "title_zh": "IGC与IGF规则修正案：《国际散装运输液化气体船舶构造和设备规则》第6章修正案（MSC.523(106)）"
  },
  "b8e087d7d0bc7371": {
   "org": "IMO",
@@ -1166,8 +1166,8 @@
   "key": "b8e087d7d0bc7371",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "1974年SOLAS公约第II-2章和第V章修正案（MSC.550(108)）"
+  "times_seen": 20,
+  "title_zh": "1974年SOLAS第II-2章和第V章修正案（MSC.550(108)）"
  },
  "dab18fe761c1f9e4": {
   "org": "IMO",
@@ -1191,8 +1191,8 @@
   "key": "dab18fe761c1f9e4",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《使用气体或其他低闪点燃料船舶安全国际规则》（IGF规则）修正案（MSC.551(108)）"
+  "times_seen": 20,
+  "title_zh": "《使用气体或其他低闪点燃料船舶国际安全规则》（IGF规则）修正案（MSC.551(108)）"
  },
  "0bf16259a4a1a795": {
   "org": "IMO",
@@ -1216,7 +1216,7 @@
   "key": "0bf16259a4a1a795",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "《国际海运危险货物规则》修正案（MSC.556(109)）"
  },
  "a70f248fd35b6921": {
@@ -1241,7 +1241,7 @@
   "key": "a70f248fd35b6921",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "救生艇和救助艇、降落装置等维护、彻底检查、操作试验、大修和修理要求修正案（MSC.559(108)）"
  },
  "44d86ca85833608a": {
@@ -1266,8 +1266,8 @@
   "key": "44d86ca85833608a",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《国际散装谷物安全运输规则》（第MSC.23(59)号决议）修正案（MSC.552(108)）"
+  "times_seen": 20,
+  "title_zh": "《国际散装谷物安全运输规则》修正案（MSC.552(108)）"
  },
  "5ca652a8c9c1cc04": {
   "org": "IMO",
@@ -1291,8 +1291,8 @@
   "key": "5ca652a8c9c1cc04",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "1974年SOLAS公约第II-1、II-2、V、XIV章及附录修正案（MSC.532(107)）"
+  "times_seen": 20,
+  "title_zh": "1974年SOLAS第II-1、II-2、V、XIV章及附录修正案（MSC.532(107)）"
  },
  "6f2a502de5c932f0": {
   "org": "IMO",
@@ -1316,7 +1316,7 @@
   "key": "6f2a502de5c932f0",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "1978年SOLAS议定书附录修正案（MSC.533(107)）"
  },
  "9d206564bdca9bbf": {
@@ -1341,7 +1341,7 @@
   "key": "9d206564bdca9bbf",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "1988年SOLAS议定书附录修正案（MSC.534(107)）"
  },
  "b72c22342117a540": {
@@ -1366,8 +1366,8 @@
   "key": "b72c22342117a540",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《1994年国际高速船安全规则》（1994 HSC规则）修正案（MSC.536(107)）"
+  "times_seen": 20,
+  "title_zh": "《1994年高速船安全国际规则》（1994 HSC规则）修正案（MSC.536(107)）"
  },
  "01e8e5fbf1547c02": {
   "org": "IMO",
@@ -1391,8 +1391,8 @@
   "key": "01e8e5fbf1547c02",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《2000年国际高速船安全规则》（2000 HSC规则）修正案（MSC.537(107)）"
+  "times_seen": 20,
+  "title_zh": "《2000年高速船安全国际规则》（2000 HSC规则）修正案（MSC.537(107)）"
  },
  "15b62aca5d8f721f": {
   "org": "IMO",
@@ -1416,7 +1416,7 @@
   "key": "15b62aca5d8f721f",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "《国际海运固体散装货物规则》（IMSBC规则）修正案（07-23修正案）（MSC.535(107)）"
  },
  "65c72fe198dde226": {
@@ -1441,8 +1441,8 @@
   "key": "65c72fe198dde226",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《国际极地水域营运船舶规则》（极地规则）修正案（MSC.538(107)）"
+  "times_seen": 20,
+  "title_zh": "《极地水域营运船舶国际规则》（极地规则）修正案（MSC.538(107)）"
  },
  "4d79f26b014ec842": {
   "org": "IMO",
@@ -1465,7 +1465,7 @@
   "key": "4d79f26b014ec842",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
+  "times_seen": 20,
   "title_zh": "《国际散装运输液化气体船舶构造和设备规则》（IGC规则）修正案（MSC.566(109)）"
  },
  "2b68832cd908dc85": {
@@ -1489,8 +1489,8 @@
   "key": "2b68832cd908dc85",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《2008年NOx技术规则》修正案（对重大改装或改认证至原未认证Tier的发动机的认证）（MEPC.398(83)）"
+  "times_seen": 20,
+  "title_zh": "《2008年NOx技术规则》修正案（经重大改装或认证至原未认证Tier的发动机认证）（MEPC.398(83)）"
  },
  "73995feb652e0212": {
   "org": "IMO",
@@ -1513,8 +1513,8 @@
   "key": "73995feb652e0212",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "1974年SOLAS公约第II-1章修正案（MSC.549(108)）"
+  "times_seen": 20,
+  "title_zh": "1974年SOLAS第II-1章修正案（MSC.549(108)）"
  },
  "a4f168fabeaac05c": {
   "org": "IMO",
@@ -1537,8 +1537,8 @@
   "key": "a4f168fabeaac05c",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "《使用气体或其他低闪点燃料船舶安全国际规则》（IGF规则）修正案（MSC.567(109)）"
+  "times_seen": 20,
+  "title_zh": "《使用气体或其他低闪点燃料船舶国际安全规则》（IGF规则）修正案（MSC.567(109)）"
  },
  "0df1d5ad62cc5393": {
   "org": "HKMD",
@@ -1563,8 +1563,8 @@
   "key": "0df1d5ad62cc5393",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "海员培训、发证和值班标准规则《STCW规则》（MSIN 7/2026）"
+  "times_seen": 20,
+  "title_zh": "《STCW规则》——甲醇/乙醇与氨燃料船舶海员培训临时指南（MSIN 7/2026）"
  },
  "64360f7fe080c24b": {
   "org": "HKMD",
@@ -1586,8 +1586,8 @@
   "key": "64360f7fe080c24b",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19,
-  "title_zh": "海事劳工公约：经修订《2006年海事劳工公约》2025年修正案（MSIN 14/2026）"
+  "times_seen": 20,
+  "title_zh": "《2006年海事劳工公约》2025年修正案（MSIN 14/2026）"
  },
  "5a7362d971498607": {
   "org": "HKMD",
@@ -1695,7 +1695,7 @@
   "key": "21aa565d19492215",
   "first_seen": "2026-11-09",
   "status": "持续跟踪",
-  "times_seen": 19
+  "times_seen": 20
  },
  "830651d65670eb1f": {
   "org": "HKMD",
@@ -1925,7 +1925,7 @@
   "key": "9038d41425e9940e",
   "first_seen": "2026-11-10",
   "status": "持续跟踪",
-  "times_seen": 7,
+  "times_seen": 8,
   "closed": true
  },
  "12282b764f06c861": {
@@ -1969,7 +1969,7 @@
   "key": "b5a572ba31e253f9",
   "first_seen": "2026-11-10",
   "status": "持续跟踪",
-  "times_seen": 18,
+  "times_seen": 19,
   "closed": true
  },
  "bf1a5c257585c508": {
@@ -2059,7 +2059,7 @@
   "key": "842c7424c60ad0e0",
   "first_seen": "2026-11-11",
   "status": "持续跟踪",
-  "times_seen": 15,
+  "times_seen": 16,
   "closed": true
  },
  "a005392989fb64ba": {
@@ -2081,9 +2081,9 @@
   "key": "a005392989fb64ba",
   "first_seen": "2026-11-12",
   "status": "持续跟踪",
-  "times_seen": 13,
+  "times_seen": 14,
   "closed": true,
-  "title_zh": "IMO 秘书长呼吁各国在霍尔木兹海峡执行海事规则"
+  "title_zh": "IMO秘书长呼吁各国在霍尔木兹海峡执行海事规则"
  },
  "5c15016c854f1e70": {
   "org": "IMO",
@@ -2287,7 +2287,7 @@
   "first_seen": "2026-11-16",
   "status": "本期新增",
   "times_seen": 1,
-  "title_zh": "IMO 在无排放成本下面临净零框架合规挑战"
+  "title_zh": "IMO净零框架合规面临挑战：缺乏排放成本机制"
  },
  "afb0e539d8f429bd": {
   "org": "IMO",
@@ -2354,7 +2354,7 @@
   "key": "1bba5ad46e795a09",
   "first_seen": "2026-11-16",
   "status": "持续跟踪",
-  "times_seen": 9,
+  "times_seen": 10,
   "closed": true
  },
  "46d908aa1d784ab6": {
@@ -2535,7 +2535,7 @@
   "status": "持续跟踪",
   "times_seen": 6,
   "closed": true,
-  "title_zh": "劳氏船级社批准核动力船新入级规范"
+  "title_zh": "劳氏船级社批准核动力船舶新入级规则"
  },
  "24ceffbc81dc84b8": {
   "org": "LR",
@@ -2556,7 +2556,7 @@
   "key": "24ceffbc81dc84b8",
   "first_seen": "2026-11-23",
   "status": "持续跟踪",
-  "times_seen": 6,
+  "times_seen": 7,
   "closed": true
  },
  "715ea2af0d01a992": {
@@ -2576,16 +2576,9 @@
   "favicon": "",
   "score": 57,
   "key": "715ea2af0d01a992",
-  "also": [
-   {
-    "org": "行业",
-    "source": "Google News · 法规通报",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRmJNUFNhZ0RMb3MwUWJ6TkdwZ1QxcVZITUFadEVhTlZUcWZJd3VLOFBGRnJDLUVYSVVmS2VhcFhzTkphcW1kYm9oVjF3V2EyX2t2MkNzak91bmpoMTkyQzJMUGFlbTdEVGx1cDAzUnNkRWRyRXRvX0lzQlh6THc0ejRWRHNyRFFsWnJtVy1Ub0J1Q2YwZkpETTd5aHh5Z3QxYXlPOE1KMA?oc=5"
-   }
-  ],
   "first_seen": "2026-11-23",
   "status": "持续跟踪",
-  "times_seen": 6,
+  "times_seen": 7,
   "closed": true
  },
  "8c6bccb410cb53d0": {
@@ -2672,8 +2665,8 @@
   "score": 57,
   "key": "383bc55c52623a63",
   "first_seen": "2026-11-24",
-  "status": "本期新增",
-  "times_seen": 1
+  "status": "持续跟踪",
+  "times_seen": 2
  },
  "79b3d3bc35f09f8f": {
   "org": "IMO",
@@ -2779,16 +2772,16 @@
   "score": 45,
   "key": "45c3ed419836a2fd",
   "first_seen": "2026-11-24",
-  "status": "本期新增",
-  "times_seen": 2
+  "status": "持续跟踪",
+  "times_seen": 3
  },
  "8357b8297c1902db": {
   "org": "CCS",
   "org_cn": "中国船级社",
   "title": "参与技术与国际规则共建，中船七〇四所成为国际智能航运联盟创始成员",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5STkM1cGdZaWJBaEhJVHc2cDRTOVl0TUhZY1o1bGFRVjdNcUcxbkFfX2o5NHFSLXFUMHhXTHVPNzRsVk5WN3dtUDRQcUFnRlgwNHFZN0tqRy1KQQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yRFYwWmRpZnpmTXZOYjBqckFHcEVBcFJrVC1mVmZyZlljaDloWnpzLTdWd3lxWGtLVUk0MWlINmNLZjJjb2x3Vnl6OVdEbkxhdjYzUXVzVXg1MTNy?oc=5",
   "summary": "参与技术与国际规则共建，中船七〇四所成为国际智能航运联盟创始成员    上观新闻",
-  "pub": "2026-11-12",
+  "pub": "2026-11-11",
   "eif": "",
   "eif_prec": "",
   "type": "规则改版",
@@ -2800,8 +2793,8 @@
   "score": 57,
   "key": "8357b8297c1902db",
   "first_seen": "2026-11-24",
-  "status": "本期新增",
-  "times_seen": 1
+  "status": "持续跟踪",
+  "times_seen": 2
  },
  "2bfa52312fffb943": {
   "org": "CCS",
@@ -2842,6 +2835,251 @@
   "score": 45,
   "key": "84d1184cd2191c69",
   "first_seen": "2026-11-24",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "f709829e800ca112": {
+  "org": "LR",
+  "org_cn": "劳氏船级社",
+  "title": "LR publishes new Rules for nuclear-powered ships and offshore units",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV2FOZGJUc0FOUXJBOUtpWUU1ZHBOY0FqenMyMXFqOGpCUmM3U2RpU25RNGdhQUsxRUpnRmtzdk11Y3k3WnVVa2NfQU1PQnhwVk1pT3A4MXRBSHFTblpQSDdVV0tTYnlQdTJsczdUY3dFcnk0d2MtMXBWR0t6c3FsbkJ2UVVZMGp2QVdJZUEyUUdwaG5xYWF3T1l1Q29rRU1aMkNMcGZ1ZG9jMkpGTHRQVl9zTERuNDUwWnhNMWhQeVEwR2Q2VldaQ1AwYy1WNXJudmc5R3R4emJZUnlJRFU5N3FQdGpvXzllVkhQSQ?oc=5",
+  "summary": "LR publishes new Rules for nuclear-powered ships and offshore units    Lloyd's Register",
+  "pub": "2026-11-19",
+  "eif": "",
+  "eif_prec": "",
+  "type": "规则改版",
+  "tags": [],
+  "source": "Google News · Lloyd's Register",
+  "origin": "Lloyd's Register",
+  "official": false,
+  "favicon": "",
+  "score": 57,
+  "key": "f709829e800ca112",
+  "also": [
+   {
+    "org": "LR",
+    "source": "Google News · Lloyd's Register",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaTRWRzhqZlVOQ0I2WDAtdmZlWTFnaXVrNDQtSU1tYkpScE5SOTZvbVliOUxGeVFONnY5TWczNDdIR3ZXUDlzS1BZUnlmMU5YUVNtX2lXeFZncF9hNW1VMUJPZ1BZVXlWYjdVemRpNnVXRTNwd1NoOEJoWm9nbUlQSTF0Z0RBSFg3WjJseUhvSl9IWE5Tc3lHQ2xRbm9IRmFLUzVXYU5raXVPZ2wyZ0JJaVM0eE4wUjFxN0JFa3hNSTVTNFYxNlY5TlRNTFc?oc=5"
+   },
+   {
+    "org": "行业",
+    "source": "Google News · 法规通报",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWVEOW5nYkJydXNwbXdaeGM5X3ViU0w1RHJubkJTcGlIN0Z2STk3VHJ3dUY1RzhJTC1XMHUxdE5kRVY1ck84NXRJZXdFS0JseVlDQzBRd3lYcF9sNzZjYzNYYXZ4QUV3VWJiMDFheGI1MGtITkhURFl4blZvbHBxV3NnWHZXdkNTOTlRbzlveWxKZzVPZ1I2VUdySmhPMGQ5OVlTUlZfaFJlVEk2WWk4?oc=5"
+   }
+  ],
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "cd9ef52c42e02295": {
+  "org": "IMO",
+  "org_cn": "国际海事组织",
+  "title": "MSC and ZIM face US fines over undisclosed shipping pact",
+  "link": "https://splash247.com/msc-and-zim-face-us-fines-over-undisclosed-shipping-pact/",
+  "summary": "Mediterranean Shipping Co (MSC) and Israel’s ZIM face potentially substantial fines in the US over allegations the two carriers operated under a far more extensive cooperation agreement than the one disclosed to regulators. The Federal Maritime Commission (FMC) has launched enforcement proceedings a",
+  "pub": "2026-12-04",
+  "eif": "",
+  "eif_prec": "",
+  "type": "行业动态",
+  "tags": [],
+  "source": "Splash247（行业 RSS）",
+  "origin": "行业",
+  "official": false,
+  "favicon": "",
+  "score": 57,
+  "key": "cd9ef52c42e02295",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "e638535acd27b2cb": {
+  "org": "IMO",
+  "org_cn": "国际海事组织",
+  "title": "FMC Launches Enforcement Action Against MSC and ZIM Over Undisclosed Shipping Agreement",
+  "link": "https://gcaptain.com/fmc-launches-enforcement-action-against-msc-and-zim-over-undisclosed-shipping-agreement/",
+  "summary": "The Federal Maritime Commission (FMC) has launched enforcement proceedings against MSC Mediterranean Shipping Company and ZIM Integrated Shipping Services over an undisclosed cooperation agreement and potential regulatory violations that could...",
+  "pub": "2026-12-03",
+  "eif": "",
+  "eif_prec": "",
+  "type": "行业动态",
+  "tags": [],
+  "source": "gCaptain（行业 RSS）",
+  "origin": "行业",
+  "official": false,
+  "favicon": "",
+  "score": 57,
+  "key": "e638535acd27b2cb",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "a849c66590b76826": {
+  "org": "行业",
+  "org_cn": "行业媒体",
+  "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+  "link": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall/",
+  "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
+  "pub": "2026-12-03",
+  "eif": "",
+  "eif_prec": "",
+  "type": "规则改版",
+  "tags": [
+   "温室气体"
+  ],
+  "source": "gCaptain（行业 RSS）",
+  "origin": "行业",
+  "official": false,
+  "favicon": "",
+  "score": 51,
+  "key": "a849c66590b76826",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "87736cdad92639ec": {
+  "org": "行业",
+  "org_cn": "行业媒体",
+  "title": "强化宣贯重维护 规范锚泊保安全——九江彭泽海事处智管单元开展骨牌洲锚地秩序整治行动",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LQzZtTllCeDI3QnhDSGpzX2NLdjdLalhjc29GV2F1OHluVFV5ZWIwY3RiU0s5MVdYbXM2LXRpRTNrN3d5c1BuX3ZSc0lpbW9wZHl0eA?oc=5",
+  "summary": "强化宣贯重维护 规范锚泊保安全——九江彭泽海事处智管单元开展骨牌洲锚地秩序整治行动    中国水运网",
+  "pub": "2026-11-27",
+  "eif": "",
+  "eif_prec": "",
+  "type": "规则改版",
+  "tags": [],
+  "source": "Google News · 中文规范动态",
+  "origin": "中国水运网",
+  "official": false,
+  "favicon": "",
+  "score": 45,
+  "key": "87736cdad92639ec",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "2e8091fedc35d816": {
+  "org": "行业",
+  "org_cn": "行业媒体",
+  "title": "Soya Group Takes Minority Stake in FuelEU Compliance Platform BetterSea",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemxHYlVlQTN2M0VDUEE2eXl3YTQtWXA5QXcyNEhkT01nTi1YN0JaaGZXVFRTNzB0MGlmeDN1NElLdXhlaFJuaktyTkJhRU5JZUhrOXRncUxOVFJnelpkMmhBR0lFZmlNX3plV1BSVENFSnlWV21lYThqYWtZbkZmSnBGd2ZEOVVNUW5CNWdRcGtnY1RUUThINEJRbjl3SmtOX0JPczdyaWFpWDNraHBQTXZNU0g?oc=5",
+  "summary": "Soya Group Takes Minority Stake in FuelEU Compliance Platform BetterSea    Ship & Bunker",
+  "pub": "2026-11-30",
+  "eif": "",
+  "eif_prec": "",
+  "type": "行业动态",
+  "tags": [],
+  "source": "Google News · FuelEU/EU ETS 航运碳法规",
+  "origin": "Ship & Bunker",
+  "official": false,
+  "favicon": "",
+  "score": 45,
+  "key": "2e8091fedc35d816",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "7d9bdc1431b8f8a1": {
+  "org": "行业",
+  "org_cn": "行业媒体",
+  "title": "KR launches smart classification rules platform",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVJjNFpJZnBKNUktdExjSTlqd2NMYVRCbUItcjdLLVJuY3YzM2RuLVE2X0pEMTNQSXBpVllFcUVERzg4MVFzbFc5d3EzVWJjRmVvekNoWXRCSG9FeFVrVmdNZkhBZ1FacXpBUVJXd3hGUEQydzJ0WHBIMjlpLTQ4TlVrcWVSTFZTYV9aVm9kMVFtUkpmZ3U2TzN0VGd6RlZFWXBrNjVELTdWS3Nyb3R6dmRqOA?oc=5",
+  "summary": "KR launches smart classification rules platform    The Motorship",
+  "pub": "2026-11-26",
+  "eif": "",
+  "eif_prec": "",
+  "type": "规则改版",
+  "tags": [],
+  "source": "Google News · KR/IRS/RS/RINA 船级社",
+  "origin": "The Motorship",
+  "official": false,
+  "favicon": "",
+  "score": 45,
+  "key": "7d9bdc1431b8f8a1",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "a3bd0e4d95ba9fb7": {
+  "org": "行业",
+  "org_cn": "行业媒体",
+  "title": "EU deforestation rules move soymeal prices more than ships",
+  "link": "https://www.hellenicshippingnews.com/eu-deforestation-rules-move-soymeal-prices-more-than-ships/",
+  "summary": "The EU Deforestation Regulation (EUDR) applies to large operators from 30 December, and Argentine soymeal is already trading at around $25 per tonne above Brazilian meal as EU buyers look for supplies they expect to clear the new checks more easily. Our view is that the rules look more likely to shu",
+  "pub": "2026-12-04",
+  "eif": "",
+  "eif_prec": "",
+  "type": "规则改版",
+  "tags": [],
+  "source": "Hellenic Shipping News（行业 RSS）",
+  "origin": "行业",
+  "official": false,
+  "favicon": "",
+  "score": 45,
+  "key": "a3bd0e4d95ba9fb7",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "b302dd67bd681f63": {
+  "org": "IMO",
+  "org_cn": "国际海事组织",
+  "title": "Sustainability IMO Chief Explains Delay to Net-Zero Framework 2026-12-02",
+  "link": "https://www.xindemarinenews.com/news/2128001230073794562",
+  "summary": "",
+  "pub": "",
+  "eif": "",
+  "eif_prec": "",
+  "type": "行业动态",
+  "tags": [],
+  "source": "信德海事（中文站列表）",
+  "origin": "行业",
+  "official": false,
+  "favicon": "",
+  "score": 27,
+  "key": "b302dd67bd681f63",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "4464ebbcc24ff8c8": {
+  "org": "IMO",
+  "org_cn": "国际海事组织",
+  "title": "Sustainability IMO to Revisit Shipping’s Net-Zero Framework With 4 December Session Still Unconfirmed 2026-11-30",
+  "link": "https://www.xindemarinenews.com/news/2127210800562343938",
+  "summary": "",
+  "pub": "",
+  "eif": "",
+  "eif_prec": "",
+  "type": "行业动态",
+  "tags": [],
+  "source": "信德海事（中文站列表）",
+  "origin": "行业",
+  "official": false,
+  "favicon": "",
+  "score": 27,
+  "key": "4464ebbcc24ff8c8",
+  "first_seen": "2026-12-04",
+  "status": "本期新增",
+  "times_seen": 1
+ },
+ "63ff5270266a21f5": {
+  "org": "IMO",
+  "org_cn": "国际海事组织",
+  "title": "Sustainability Five Key Issues Continue to Divide IMO Member States over the Net-Zero Framework 2026-11-26",
+  "link": "https://www.xindemarinenews.com/news/2125776643856568322",
+  "summary": "",
+  "pub": "",
+  "eif": "",
+  "eif_prec": "",
+  "type": "行业动态",
+  "tags": [],
+  "source": "信德海事（中文站列表）",
+  "origin": "行业",
+  "official": false,
+  "favicon": "",
+  "score": 27,
+  "key": "63ff5270266a21f5",
+  "first_seen": "2026-12-04",
   "status": "本期新增",
   "times_seen": 1
  }
