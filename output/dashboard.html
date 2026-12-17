@@ -28,12 +28,24 @@
   button { font-size:13px; color:var(--amber); background:none; border:1px solid var(--line); border-radius:6px; padding:6px 14px; cursor:pointer; margin-top:12px; }
   button:hover { border-color:var(--amber); }
   button:disabled { opacity:.5; cursor:wait; }
+.aisign{position:relative;padding-left:12px;display:flex;flex-direction:column;gap:3px;line-height:1.4;font-family:inherit}
+.aisign::before{content:"";position:absolute;left:0;top:2px;bottom:2px;width:3px;border-radius:2px;background:#e0a524}
+.aisign .l1{font-size:13px;font-weight:700;letter-spacing:.5px}
+.aisign .l2{font-size:11.5px;font-weight:500;letter-spacing:.5px;opacity:.92}
+.aisign.light .l1{color:#0b2545}
+.aisign.light .l2{color:#5b6b7b}
+.aisign.dark .l1{color:#f2c14e}
+.aisign.dark .l2{color:rgba(255,255,255,.94)}
+.aisign.dark::before{background:#f2c14e}
+.aisign.hero-right{position:absolute;right:30px;top:50%;transform:translateY(-50%);text-align:left;max-width:46%}
+@media(max-width:720px){.aisign.hero-right{position:static;transform:none;max-width:none;margin-top:14px}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="kicker">规范雷达 · 台账</div>
   <h1>规范雷达 · 动态看板</h1>
+  <div class="aisign light"><div class="l1">绿色船舶合规与绿能改装决策AI辅助支持系统</div><div class="l2">技术中心低碳技术研发室出品</div></div>
   <div class="sub">数据每次打开时从 GitHub 实时拉取，图表为浏览器实时渲染，不是截图。</div>
   <div class="rule"></div>
   <div class="stats">
