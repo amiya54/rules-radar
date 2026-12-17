@@ -1190,6 +1190,9 @@ background:radial-gradient(closest-side,rgba(56,189,248,.22),transparent 72%)}
 .hero-top .issue{margin-left:auto;letter-spacing:0;text-transform:none;font-size:11.5px;padding:2px 10px;
 border:1px solid rgba(232,238,251,.22);border-radius:999px;color:rgba(232,238,251,.8)}
 .hero h1{margin:12px 0 0;font-size:clamp(20px,2.6vw,27px);font-weight:600;line-height:1.35;letter-spacing:.01em}
+.ai-sys-sign{margin:8px 0 0;line-height:1.5}
+.ai-sys-sign .l1{display:block;font-size:13px;font-weight:600;color:rgba(232,238,251,.9)}
+.ai-sys-sign .l2{display:block;font-size:11.5px;color:rgba(232,238,251,.6);margin-top:2px}
 .hero-sub{margin:6px 0 0;font-size:12.5px;color:rgba(232,238,251,.62);max-width:64ch}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
 .stat{padding:11px 14px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}
@@ -1590,6 +1593,7 @@ def render(ledger, fresh, health, ai=None):
       <span class="issue">第 {TODAY.isoformat()} 期</span>
     </div>
     <h1>规范雷达 · 船级社规范与强制文件改版动态</h1>
+    <div class="ai-sys-sign"><span class="l1">绿色船舶合规与绿能改装决策AI辅助支持系统</span><span class="l2">技术中心低碳技术研发室出品</span></div>
     <p class="hero-sub">覆盖 CCS / DNV / ABS / LR / BV / IMO 六方公开信息 · 自动采集 · 只做线索整理，不做法律判断</p>
     <div class="stats">
       <div class="stat"><i>本期抓取</i><b>{len(fresh)}<small>条</small></b></div>
